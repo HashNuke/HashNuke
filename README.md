@@ -12,7 +12,7 @@ SIP signaling in Elixir for voice apps
 **[VxPipe](http://github.com/HashNuke/vxpipe)** (WIP)  
 Voice AI platform in a box
 
-**[mcp_house](http://github.com/HashNuke/mcp_house)**
+**[mcp_house](http://github.com/HashNuke/mcp_house)**  
 MCP Server and Client library for Elixir
 
 **[wakewords](https://github.com/HashNuke/wakewords)**  
