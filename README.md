@@ -6,6 +6,15 @@ Recommended installation method for [Ruby](https://www.ruby-lang.org/en/document
 **[ZxClip](https://zxclip.com)**  
 Edit your audio fast, like a text document
 
+**[sipper](https://github.com/HashNuke/sipper)**  
+SIP signaling in Elixir for voice apps
+
+**[VxPipe](http://github.com/HashNuke/vxpipe)** (WIP)  
+Voice AI platform in a box
+
+**[mcp_house](http://github.com/HashNuke/mcp_house)**
+MCP Server and Client library for Elixir
+
 **[wakewords](https://github.com/HashNuke/wakewords)**  
 Train a wakewords detection AI model for your own words
 
@@ -17,6 +26,3 @@ Web-based IRC client
 
 **[WetWiki](http://github.com/HashNuke/WetWiki)** (WIP)  
 Wiki with your agent
-
-**[VxPipe](http://github.com/HashNuke/vxpipe)** (WIP)  
-Voice AI platform in a box
