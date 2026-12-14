@@ -7,7 +7,7 @@ Recommended installation method for [Ruby](https://www.ruby-lang.org/en/document
 Edit your audio fast, like a text document
 
 **[sipper](https://github.com/HashNuke/sipper)**  
-SIP signaling in Elixir for voice apps
+SIP signaling client in Elixir for voice apps
 
 **[VxPipe](http://github.com/HashNuke/vxpipe)** (WIP)  
 Voice AI platform in a box
